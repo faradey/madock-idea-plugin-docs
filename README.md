@@ -3,7 +3,7 @@
 ![Build](https://github.com/faradey/madock-idea-plugin/workflows/Build/badge.svg)
 
 <!-- Plugin description -->
-**Madock Integration** is a JetBrains IDE plugin for [Madock](https://github.com/faradey/madock) — a Docker-based development environment tool for PHP projects (Magento 2, Shopware, Shopify, PrestaShop, and more).
+**Madock Integration** is a JetBrains IDE plugin for [Madock](https://github.com/faradey/madock) — a Docker-based development environment tool for web projects (PHP, Node.js, Python, Go, and more).
 
 The plugin provides a tool window with 8 tabs to manage your Madock environment directly from the IDE, without switching to the terminal:
 
@@ -22,7 +22,9 @@ Each tab includes an embedded terminal showing command output in real time.
 ## Requirements
 
 - [Madock](https://github.com/faradey/madock) installed and available in `$PATH`
-- PhpStorm or IntelliJ IDEA 2024.2+
+- Any JetBrains IDE version 2024.2+: PhpStorm, IntelliJ IDEA, WebStorm, PyCharm, GoLand, RubyMine, and others
+
+> **Note:** The Debug tab's *PhpStorm Configure* button (automatic PHP Server and Remote Debug setup) is available only in PhpStorm.
 
 ## Configuration
 
